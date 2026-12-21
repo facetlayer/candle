@@ -4,14 +4,6 @@ Candle is a process manager designed for local development, worktrees, and AI ag
 
 Documentation: https://facetlayer.github.io/candle/
 
-Compared to other existing tools out there:
-
-There are production grade tools (like `pm2`, `systemd`, and others) which can be overcomplicated for
-local development. Candle aims to be simpler.
-
-There are also tools like `foreman` which are designed for local development, but they don't run processes
-in the background, so processes can't be inspected by multiple sessions.
-
 ## Features ##
 
 A few things that Candle does well:
@@ -48,6 +40,21 @@ is useful for CI jobs and integration tests that need to launch a service and wa
 Another one is `candle list-ports` which uses the OS
 to detect what ports the service(s) are using, and `candle open-browser` which uses port
 detection to open a web browser to a locally running service.
+
+## Compared to other tools ##
+
+There are a lot of process manager tools out there so here's a quick comparison of how Candle compares:
+
+**Production grade tools** - This includes `pm2`, `systemd`, and others. Good for running services on
+production cloud machines. But, these tend to be overcomplicated for local development. They tend
+to require a little more work on your side to get processes configured and running. And, they don't
+offer any help when running worktrees.
+
+
+**Dev-focused tools** - Another popular one is `foreman` (and some similar ones) which helps you run a bunch of services
+in a local directory. But, it only runs processes in the foreground, so it doesn't provide
+a way for other sessions to look at those same processes. So for example, it doesn't have
+a builtin way for a coding agent to check the `logs` for a process that was already running.
 
 ## Installation ##
 
