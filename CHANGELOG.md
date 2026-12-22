@@ -1,4 +1,5 @@
 # Unreleased
+ - The dashboard has an icon.
  - Add `candle dashboard`, a web dashboard listing every running service with buttons to open their ports in the browser and to kill them. `candle dashboard open` runs it in the background as a Candle-managed service and opens it, `candle dashboard close` stops it, and `candle dashboard run` runs it in the foreground.
 
 # 1.0.0 (2026-10-04)

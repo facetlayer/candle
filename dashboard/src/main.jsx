@@ -1,3 +1,4 @@
+import logo from './assets/logo.png';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 
@@ -252,6 +253,7 @@ function App() {
         <div className="page">
             <header className="top">
                 <div className="brand">
+                    <img src={logo} alt="" />
                     <h1>Candle</h1>
                     {data && <span className="version">v{data.version}</span>}
                 </div>

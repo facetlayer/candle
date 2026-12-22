@@ -73,6 +73,12 @@ code {
     gap: 8px;
 }
 
+.brand img {
+    align-self: center;
+    width: 30px;
+    height: 30px;
+}
+
 .brand h1 {
     margin: 0;
     font-size: 22px;

@@ -1,0 +1,4 @@
+{
+  "name": "Candle",
+  "icons": { "source": "dashboard/icon-source.png", "web": "dashboard/src/assets" }
+}
